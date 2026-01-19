@@ -1,0 +1,32 @@
+.btn{
+    color: blue;
+    background-color: yellow;
+}
+.btn-primary{
+    color: white;
+    background-color: green;
+}
+.btn-danger{
+    color: white;
+    background-color: red;
+}
+.btn-success{
+    color: white;
+    background-color: lime;
+}
+.btn-warning{
+    color: black;
+    background-color: orange;
+}
+.btn-info{
+    color: white;
+    background-color: cyan;
+}
+.btn-light{
+    color: black;
+    background-color: lightgrey;
+}
+.btn-dark{
+    color: white;
+    background-color: black;
+}
